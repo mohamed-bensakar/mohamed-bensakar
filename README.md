@@ -54,6 +54,8 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <a href="https://github.com/mohamed-bensakar/OSPF-Multi-Zone"><img src="assets/project-ospf.svg" width="100%" alt="Lab 03, OSPF Multi-Zone Network: three OSPF areas and two Area Border Routers. Open repository."></a>
 
+<a href="https://github.com/mohamed-bensakar/BGP-Multi-AS"><img src="assets/project-bgp.svg" width="100%" alt="Lab 04, BGP Multi-AS Routing: external BGP between three autonomous systems. Open repository."></a>
+
 <div align="center">
 
 Each repository includes the <code>.pkt</code> file, a topology diagram, device configs and a verification guide.
