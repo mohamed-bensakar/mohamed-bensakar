@@ -1,0 +1,119 @@
+<div align="center">
+
+<img src="assets/hero.svg" width="100%" alt="Mohamed Bensakar: IT Infrastructure, Networking and Cybersecurity. Understand the network, then defend it.">
+
+<p>
+<a href="#identity"><code>01 identity</code></a> &nbsp;
+<a href="#skills"><code>02 skills</code></a> &nbsp;
+<a href="#projects"><code>03 projects</code></a> &nbsp;
+<a href="#route"><code>04 route</code></a> &nbsp;
+<a href="#telemetry"><code>05 telemetry</code></a> &nbsp;
+<a href="#connect"><code>06 connect</code></a>
+</p>
+
+</div>
+
+<a name="identity"></a>
+<img src="assets/hop-01.svg" width="100%" alt="Hop 01: Identity">
+
+I'm **Mohamed**, a networking student in Morocco with a strong passion for **cybersecurity**. I'm building my foundations in how data moves, how networks are designed and how they are protected. After this year I'm moving into security, because I believe you can only defend a network you truly understand.
+
+This profile is my learning log: I document my labs, notes and projects here as I grow.
+
+<img src="assets/identity.svg" width="100%" alt="Role: networking student. Focus: IT infrastructure, networking and security. Now: building networking foundations. Next: cybersecurity after this year. Based in Morocco. Ask me about subnetting, VLANs and how packets travel.">
+
+<img src="assets/packet.svg" width="100%" alt="A packet's journey: your device, switch, router, firewall, destination">
+
+<br>
+
+<a name="skills"></a>
+<img src="assets/hop-02.svg" width="100%" alt="Hop 02: Skill stack">
+
+<img src="assets/skills.svg" width="100%" alt="Skills grouped into lab-proven, studying and roadmap">
+
+<details>
+<summary><b>Plain-text skill list</b></summary>
+<br>
+
+| Level | Skills |
+|---|---|
+| **Lab-proven** (in my public labs) | Cisco Packet Tracer, Cisco IOS, VLANs, 802.1Q trunks, inter-VLAN routing, OSPF multi-area, HSRP, EtherChannel (LACP), PortFast and BPDU Guard, ACLs, NAT, DHCP and relay, port security, SSH |
+| **Studying** | CCNA 200-301 topics, TCP/IP and subnetting, network infrastructure, Linux administration, Kali Linux, Wireshark, Nmap, network security, cybersecurity fundamentals, GNS3 |
+| **On the roadmap** | pfSense, Active Directory, Windows Server, Python automation, Bash, TryHackMe, HackTheBox |
+
+</details>
+
+<br>
+
+<a name="projects"></a>
+<img src="assets/hop-03.svg" width="100%" alt="Hop 03: Project labs">
+
+<a href="https://github.com/mohamed-bensakar/CCNA-Project-01"><img src="assets/project-multizone.svg" width="100%" alt="Lab 01, Multi-Zone Enterprise Network: OSPF multi-area, HSRP, EtherChannel, VLANs, ACL, NAT, DHCP. Open repository."></a>
+
+<a href="https://github.com/mohamed-bensakar/CCNA-Project-02"><img src="assets/project-hq-branch.svg" width="100%" alt="Lab 02, Secure HQ and Branch Network: VLANs, router-on-a-stick, OSPF, DHCP relay, ACL, port security, SSH. Open repository."></a>
+
+<a href="https://github.com/mohamed-bensakar/OSPF-Multi-Zone"><img src="assets/project-ospf.svg" width="100%" alt="Lab 03, OSPF Multi-Zone Network: three OSPF areas and two Area Border Routers. Open repository."></a>
+
+<a href="https://github.com/mohamed-bensakar/BGP-Multi-AS"><img src="assets/project-bgp.svg" width="100%" alt="Lab 04, BGP Multi-AS Routing: external BGP between three autonomous systems. Open repository."></a>
+
+<div align="center">
+
+Each repository includes the <code>.pkt</code> file, a topology diagram, device configs and a verification guide.
+
+</div>
+
+<br>
+
+<a name="route"></a>
+<img src="assets/hop-04.svg" width="100%" alt="Hop 04: Learning route">
+
+<img src="assets/roadmap.svg" width="100%" alt="Route: networking now, then home lab, practice, Python automation and a first cybersecurity role">
+
+### Goals
+
+- [ ] Finish my networking studies and document every lab
+- [ ] Build the home lab: pfSense, Kali and Active Directory
+- [ ] Practice on TryHackMe and HackTheBox
+- [ ] Learn Python to automate network and security tasks
+- [ ] Get my first role in cybersecurity
+
+<details>
+<summary><b>Open the home lab blueprint (planned)</b></summary>
+<br>
+
+<img src="assets/homelab.svg" width="100%" alt="Planned home lab: pfSense, core switch, Kali Linux, Windows Server with Active Directory, Windows 10 client">
+
+</details>
+
+<br>
+
+<a name="telemetry"></a>
+<img src="assets/hop-05.svg" width="100%" alt="Hop 05: Telemetry">
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mohamed-bensakar/mohamed-bensakar/output/stats.svg" width="100%" alt="GitHub activity statistics">
+
+<img src="https://raw.githubusercontent.com/mohamed-bensakar/mohamed-bensakar/output/snake-dark.svg" width="100%" alt="Animated snake over my contribution graph">
+
+</div>
+
+<br>
+
+<a name="connect"></a>
+<img src="assets/hop-06.svg" width="100%" alt="Hop 06: Connect">
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mohamed-bensakar-864b3b406/"><img src="assets/contact-linkedin.svg" width="49%" alt="LinkedIn: Mohamed Bensakar"></a>
+<a href="mailto:mohamedbensakar08@gmail.com"><img src="assets/contact-email.svg" width="49%" alt="Email: mohamedbensakar08@gmail.com"></a>
+
+<!-- Discord: remove these comment markers and put your Discord user ID in the link
+<a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+-->
+
+<img src="assets/footer.svg" width="100%" alt="Understand the network first. Then learn how to defend it.">
+
+<img src="https://komarev.com/ghpvc/?username=mohamed-bensakar&label=PROFILE+VIEWS&color=3d7bff&style=flat-square" alt="Profile views">
+
+</div>
