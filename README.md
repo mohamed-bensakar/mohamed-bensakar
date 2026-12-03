@@ -37,8 +37,8 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 | Level | Skills |
 |---|---|
-| **Lab-proven** (in my public labs) | Cisco Packet Tracer, Cisco IOS, VLANs, 802.1Q trunks, inter-VLAN routing, OSPF multi-area, HSRP, EtherChannel (LACP), PortFast and BPDU Guard, ACLs, NAT, DHCP and relay, port security, SSH |
-| **Studying** | CCNA 200-301 topics, TCP/IP and subnetting, network infrastructure, Linux administration, Kali Linux, Wireshark, Nmap, network security, cybersecurity fundamentals, GNS3 |
+| **Lab-proven** (in my public labs) | Cisco Packet Tracer, Cisco IOS, VLANs, 802.1Q trunks, inter-VLAN routing, OSPF multi-area, eBGP, HSRP, EtherChannel (LACP), VTP, PortFast and BPDU Guard, ACLs, NAT, DHCP and relay, NTP, port security, SSH, RIPng and OSPFv3 (IPv6), DHCPv6, wireless LAN, Wireshark packet analysis (TCP, DNS, SSH) |
+| **Studying** | CCNA 200-301 topics, TCP/IP and subnetting, network infrastructure, Linux administration, Kali Linux, Nmap, network security, cybersecurity fundamentals, GNS3 |
 | **On the roadmap** | pfSense, Active Directory, Windows Server, Python automation, Bash, TryHackMe, HackTheBox |
 
 </details>
@@ -58,9 +58,29 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <div align="center">
 
-Each repository includes the <code>.pkt</code> file, a topology diagram, device configs and a verification guide.
+Each lab above includes the <code>.pkt</code> file, a topology diagram, device configs and a verification guide.
 
 </div>
+
+<img src="assets/lab-library.svg" width="100%" alt="Lab library: 13 public repositories, 12 Packet Tracer labs and one Wireshark analysis">
+
+<details open>
+<summary><b>Open the links to every repository</b></summary>
+<br>
+
+| Repository | What it covers |
+|---|---|
+| [VTP-EtherChannel](https://github.com/mohamed-bensakar/VTP-EtherChannel) | VTP and EtherChannel between switches |
+| [DHCP-Relay](https://github.com/mohamed-bensakar/DHCP-Relay) | DHCP relay across routed networks |
+| [NTP-Time-Sync](https://github.com/mohamed-bensakar/NTP-Time-Sync) | Time synchronization with NTP |
+| [Port-Security](https://github.com/mohamed-bensakar/Port-Security) | Switch port security |
+| [RIPng-IPv6-Routing](https://github.com/mohamed-bensakar/RIPng-IPv6-Routing) | IPv6 routing with RIPng |
+| [OSPFv3-DHCPv6](https://github.com/mohamed-bensakar/OSPFv3-DHCPv6) | OSPFv3 with stateless and stateful DHCPv6 |
+| [HSRP-Gateway-Redundancy](https://github.com/mohamed-bensakar/HSRP-Gateway-Redundancy) | First-hop gateway redundancy with HSRP |
+| [Wireless-LAN-AP](https://github.com/mohamed-bensakar/Wireless-LAN-AP) | Wireless router and access point |
+| [Wireshark-Traffic-Analysis](https://github.com/mohamed-bensakar/Wireshark-Traffic-Analysis) | Wireshark captures of a TCP handshake, DNS and SSH |
+
+</details>
 
 <br>
 
