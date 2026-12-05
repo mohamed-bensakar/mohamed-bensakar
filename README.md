@@ -26,6 +26,10 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <br>
 
+<img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus, list of lab repositories and current status">
+
+<br>
+
 <a name="skills"></a>
 <img src="assets/hop-02.svg" width="100%" alt="Hop 02: Skill stack">
 
