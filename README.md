@@ -49,6 +49,10 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <br>
 
+<img src="assets/netmap.svg" width="100%" alt="Network map: Mohamed Bensakar at the centre, five areas and thirteen repositories around it">
+
+<br>
+
 <a name="projects"></a>
 <img src="assets/hop-03.svg" width="100%" alt="Hop 03: Project labs">
 
