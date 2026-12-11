@@ -26,7 +26,7 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <br>
 
-<img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus, list of lab repositories and current status">
+<img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus, a traceroute along my learning route and current status">
 
 <br>
 
@@ -49,7 +49,7 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <br>
 
-<img src="assets/netmap.svg" width="100%" alt="Network map: Mohamed Bensakar at the centre, six areas and sixteen repositories around it">
+<img src="assets/method.svg" width="100%" alt="My method: design, configure, verify, document, publish">
 
 <br>
 
@@ -70,28 +70,7 @@ Each lab above includes the <code>.pkt</code> file, a topology diagram, device c
 
 </div>
 
-<img src="assets/lab-library.svg" width="100%" alt="Lab library: 16 public repositories, 15 Packet Tracer labs and one Wireshark analysis">
-
-<details open>
-<summary><b>Open the links to every repository</b></summary>
-<br>
-
-| Repository | What it covers |
-|---|---|
-| [VTP-EtherChannel](https://github.com/mohamed-bensakar/VTP-EtherChannel) | VTP and EtherChannel between switches |
-| [DHCP-Relay](https://github.com/mohamed-bensakar/DHCP-Relay) | DHCP relay across routed networks |
-| [NTP-Time-Sync](https://github.com/mohamed-bensakar/NTP-Time-Sync) | Time synchronization with NTP |
-| [Port-Security](https://github.com/mohamed-bensakar/Port-Security) | Switch port security |
-| [RIPng-IPv6-Routing](https://github.com/mohamed-bensakar/RIPng-IPv6-Routing) | IPv6 routing with RIPng |
-| [OSPFv3-DHCPv6](https://github.com/mohamed-bensakar/OSPFv3-DHCPv6) | OSPFv3 with stateless and stateful DHCPv6 |
-| [HSRP-Gateway-Redundancy](https://github.com/mohamed-bensakar/HSRP-Gateway-Redundancy) | First-hop gateway redundancy with HSRP |
-| [Wireless-LAN-AP](https://github.com/mohamed-bensakar/Wireless-LAN-AP) | Wireless router and access point |
-| [Enterprise-Network-eBGP](https://github.com/mohamed-bensakar/Enterprise-Network-eBGP) | Enterprise network with an external AS, eBGP and NAT |
-| [Enterprise-Campus-Network](https://github.com/mohamed-bensakar/Enterprise-Campus-Network) | Two-site campus with HSRP, OSPF areas and ISP routers |
-| [Company-Network](https://github.com/mohamed-bensakar/Company-Network) | WAN ring with dual-core switches, HSRP and a server VLAN rule |
-| [Wireshark-Traffic-Analysis](https://github.com/mohamed-bensakar/Wireshark-Traffic-Analysis) | Wireshark captures of a TCP handshake, DNS and SSH |
-
-</details>
+<a href="https://github.com/mohamed-bensakar?tab=repositories"><img src="assets/all-repos.svg" width="100%" alt="See every repository on GitHub"></a>
 
 <br>
 
