@@ -34,6 +34,10 @@ This profile is my learning log: I document my labs, notes and projects here as 
 
 <br>
 
+<img src="assets/encap.svg" width="100%" alt="Animated packet journey: data wrapped in TCP, IP and Ethernet headers, then sent as bits">
+
+<br>
+
 <a name="skills"></a>
 <img src="assets/hop-02.svg" width="100%" alt="Hop 02: Skill stack">
 
